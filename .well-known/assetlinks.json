@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.lelfh32.smartwallet",
+        "sha256_cert_fingerprints": ["75:64:82:DF:3D:F1:75:A3:B4:D8:22:E3:1B:C8:2A:96:BB:03:8D:F8:54:DB:A2:DF:A3:CD:46:BE:89:CE:E3:5B"]
+      }
+    }]
